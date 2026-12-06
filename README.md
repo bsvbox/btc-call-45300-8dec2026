@@ -12,7 +12,7 @@ One Bitcoin price call for 00:00 UTC 8 December 2026: $45,300, with one sentence
 python3 main.py
 ```
 
-The program writes the call to `/output/entry.txt` (224 characters, UTF-8, no trailing newline). No network, no data feed, no trading.
+The program writes the call to `/output/entry.txt` (196 characters, UTF-8, no trailing newline). No network, no data feed, no trading.
 
 ---
 

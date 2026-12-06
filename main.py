@@ -13,10 +13,10 @@ liquidations collapsed to $677M, RSI 15).
 import os
 
 CALL = (
-    "$45,300 at 00:00 UTC 8 December 2026. After $3.9B of forced "
-    "liquidations flushed longs into the $40,833 low, 24-hour "
-    "liquidations collapsed to $677M and RSI hit 15, so exhausted "
-    "sellers let Bitcoin close the week at $45,300."
+    "$45,300 at 00:00 UTC 8 December 2026. $3.9B of liquidations "
+    "flushed longs to the $40,833 low, 24h liquidations collapsed "
+    "to $677M and RSI hit 15, so exhausted sellers let Bitcoin "
+    "close at $45,300."
 )
 
 
