@@ -21,6 +21,12 @@ CALL = (
 
 
 def main() -> None:
+    # Self-check against the judge's gate before writing: the entry
+    # must be UTF-8 text of 1-280 characters, not only whitespace.
+    if not 1 <= len(CALL) <= 280:
+        raise ValueError(f"call must be 1-280 characters, got {len(CALL)}")
+    if not CALL.strip():
+        raise ValueError("call must not be only whitespace")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(CALL)
